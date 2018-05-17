@@ -59,7 +59,7 @@ Address: `http://staging.concent.golem.network`
 | [concent-deployment-values](https://github.com/golemfactory/concent-deployment-values)             | [d9ba0385](https://github.com/golemfactory/concent-deployment-values/commit/82236d2b124d70fac912cbb48ebd4d23fda8e254) | [staging branch](https://github.com/golemfactory/concent-deployment-values/tree/staging)
 | [golem-messages](https://github.com/golemfactory/golem-messages)                                   | [2.8.0](https://github.com/golemfactory/golem-messages/tree/v2.8.0)                                                   | [Concent requirements on staging branch](https://github.com/golemfactory/concent/blob/staging/concent_api/requirements.txt) 
 | [golem-smart-contracts-interface](https://github.com/golemfactory/golem-smart-contracts-interface) | [1.1.0](https://github.com/golemfactory/golem-smart-contracts-interface/tree/v1.1.0)                                  | [Concent requirements on staging branch](https://github.com/golemfactory/concent/blob/staging/concent_api/requirements.txt) 
-
+### Keys and certificates
 #### Concent public key
 ```python
 b'b\x9b>\xf3\xb3\xefW\x92\x93\xfeIW\xd1\n\xf0j\x91\t\xdf\x95\x84\x81b6C\xe8\xe0\xdb\\.P\x00;rZM\xafQI\xf7G\x95\xe3\xe3.h\x19\xf1\x0f\xfa\x8c\xed\x12:\x88\x8aK\x00C9 \xf0~P'
@@ -106,7 +106,7 @@ Address: `http://devel.concent.golem.network`
 | [concent-deployment-values](https://github.com/golemfactory/concent-deployment-values)             | [dev branch](https://github.com/golemfactory/concent-deployment-values/tree/dev)
 | [golem-messages](https://github.com/golemfactory/golem-messages)                                   | [Concent requirements on dev branch](https://github.com/golemfactory/concent/blob/dev/concent_api/requirements.txt) 
 | [golem-smart-contracts-interface](https://github.com/golemfactory/golem-smart-contracts-interface) | [Concent requirements on dev branch](https://github.com/golemfactory/concent/blob/dev/concent_api/requirements.txt) 
-
+### Keys and certificates
 #### Concent public key
 ```python
 b'\xf3\x97\x19\xcdX\xda\x86tiP\x1c&\xd39M\x9e\xa4\xddb\x89\xb5,]O\xd5cR\x84\xb85\xed\xc9\xa17e,\xb2s\xeb\n1\xcaN.l\xba\xc3\xb7\xc2\xba\xff\xabN\xde\xb3\x0b\xa6l\xbf6o\x81\xe0;'

@@ -47,6 +47,7 @@ NIoihy/Kws0NU4N0h+nbtwkZiGFbZOYFP/++Xe2/UOI1m8pzDp1hlUy0rV7sKzLh
 MoHVrkO7K9w=
 -----END CERTIFICATE-----
 ```
+`Expires: 11.05.2019`
 
 ## staging
 Address: `http://staging.concent.golem.network`
@@ -92,7 +93,7 @@ gRHfKFGXkkBOJG/cMtfRjT1YY5dyCTwgXm4VakiEao7DLSVhTKM64i1AHfYGWbv5
 pOdUgtVgcEYihjVmJ88=
 -----END CERTIFICATE-----
 ```
-
+`Expires: 16.03.2019`
 ## dev
 Address: `http://devel.concent.golem.network`
 
@@ -139,3 +140,4 @@ NYXn05EbBPA2dVb3jLRXy3q/Pewi2JHXAY/nFvg21RPNRyDHk33raJvLkRnQJES2
 T4gsko3gS8TVHrL+bHbBSeXsIMUvXEQ0bc/+5IE1CWcapMJF4XHylnZWfwd1fNFd
 -----END CERTIFICATE-----
 ```
+`Expires: 07.02.2019`

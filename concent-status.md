@@ -21,6 +21,11 @@ Address: `https://test.concent.golem.network`
 b"\xf0\x08\xd9\x80V\t\xf3'B\x83\x8dT\xec\xa7s\x1d\xfdC\x92\xa8}GM\x94\x03F\xeaF\xd8\x05\xeaj\xd9p4|y\xef\x0b\xe0\x94\xb3@\xd2{\xf6\x90G \x7f4\x1d\x0f6\xcd\xba\xf8^\x02,;\x91\xdb\xcd"
 ```
 
+#### Concent ethereum public key
+```python
+a7ea7479471be3035e3de19ecc495c13ab77d0f9c0bfcfb2b60356d89d874c6a0e016b1610719cd16581025bb65431f2c45f2ce4be2609ee88a63c9ef05e9e8c
+```
+
 #### GNT Deposit contract address
 ```python
 0x694667D7787CFca1892606E81734860a617537B2
@@ -70,6 +75,11 @@ Address: `http://staging.concent.golem.network`
 #### Concent public key
 ```python
 b'b\x9b>\xf3\xb3\xefW\x92\x93\xfeIW\xd1\n\xf0j\x91\t\xdf\x95\x84\x81b6C\xe8\xe0\xdb\\.P\x00;rZM\xafQI\xf7G\x95\xe3\xe3.h\x19\xf1\x0f\xfa\x8c\xed\x12:\x88\x8aK\x00C9 \xf0~P'
+```
+
+#### Concent ethereum public key
+```python
+b01e41603b2e45288dab70d3918f0181cd7a0b95d92cdadde27c3fdf59692bcbf08e67c3e12ebb9226ba2b61bb66d2d49f482ffe3b7d6e81b23becc30221c45f
 ```
 
 #### GNT Deposit contract address
@@ -122,6 +132,11 @@ Address: `http://devel.concent.golem.network`
 #### Concent public key
 ```python
 b'\xf3\x97\x19\xcdX\xda\x86tiP\x1c&\xd39M\x9e\xa4\xddb\x89\xb5,]O\xd5cR\x84\xb85\xed\xc9\xa17e,\xb2s\xeb\n1\xcaN.l\xba\xc3\xb7\xc2\xba\xff\xabN\xde\xb3\x0b\xa6l\xbf6o\x81\xe0;'
+```
+
+#### Concent ethereum public key
+```python
+cd53fdaa9e9f79b16b39b55d7936d2735071b6af8b7860f0bc40aa80cded80060f05cf189aec96f977a1dbc589b48b69bc529f8f5059274f0f541218c76ce136
 ```
 
 #### GNT Deposit contract address

@@ -6,14 +6,25 @@
 ## testnet
 Address: `https://test.concent.golem.network`
 
+### testnet-1
 ### Versions
 | Component                                                                                          | Version                                                                                                               | Source
 |----------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------
-| [concent](https://github.com/golemfactory/concent)                                                 | [0.10.2](https://github.com/golemfactory/concent/tree/v0.10.2)                   | [testnet branch](https://github.com/golemfactory/concent/tree/testnet)
-| [concent-deployment](https://github.com/golemfactory/concent-deployment)                           | [0.10.4](https://github.com/golemfactory/concent-deployment/tree/v0.10.4)        | [testnet branch](https://github.com/golemfactory/concent-deployment/tree/testnet)
-| [concent-deployment-values](https://github.com/golemfactory/concent-deployment-values)             | [bd8d5116](https://github.com/golemfactory/concent-deployment-values/commit/bd8d511657a8369b8db1d879f9bdef8f468ffaac) | [testnet branch](https://github.com/golemfactory/concent-deployment-values/tree/testnet)
-| [golem-messages](https://github.com/golemfactory/golem-messages)                                   | [2.15.0](https://github.com/golemfactory/golem-messages/tree/v2.15.0)                                                   | [Concent requirements on testnet branch](https://github.com/golemfactory/concent/blob/testnet/concent_api/requirements.txt)
-| [golem-smart-contracts-interface](https://github.com/golemfactory/golem-smart-contracts-interface) | [1.6.0](https://github.com/golemfactory/golem-smart-contracts-interface/tree/v1.6.0)                                  | [Concent requirements on testnet branch](https://github.com/golemfactory/concent/blob/testnet/concent_api/requirements.txt)
+| [concent](https://github.com/golemfactory/concent)                                                 | [0.11.0](https://github.com/golemfactory/concent/tree/v0.11.0)                   | [testnet branch](https://github.com/golemfactory/concent/tree/testnet)
+| [concent-deployment](https://github.com/golemfactory/concent-deployment)                           | [0.11.0](https://github.com/golemfactory/concent-deployment/tree/v0.11.0)        | [testnet branch](https://github.com/golemfactory/concent-deployment/tree/testnet)
+| [concent-deployment-values](https://github.com/golemfactory/concent-deployment-values)             | [d06d46a2](https://github.com/golemfactory/concent-deployment-values/commit/d06d46a2b228d58d34b098f23dd144e2be1a1027) | [testnet branch](https://github.com/golemfactory/concent-deployment-values/tree/testnet)
+| [golem-messages](https://github.com/golemfactory/golem-messages)                                   | [2.24.3](https://github.com/golemfactory/golem-messages/tree/v2.24.3)                                                   | [Concent requirements on testnet branch](https://github.com/golemfactory/concent/blob/testnet/concent_api/requirements.txt)
+| [golem-smart-contracts-interface](https://github.com/golemfactory/golem-smart-contracts-interface) | [1.6.1](https://github.com/golemfactory/golem-smart-contracts-interface/tree/v1.6.1)                                  | [Concent requirements on testnet branch](https://github.com/golemfactory/concent/blob/testnet/concent_api/requirements.txt)
+
+### testnet-2
+### Versions
+| Component                                                                                          | Version                                                                                                               | Source
+|----------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------
+| [concent](https://github.com/golemfactory/concent)                                                 | [0.10.3](https://github.com/golemfactory/concent/tree/v0.10.3)                   | [testnet branch](https://github.com/golemfactory/concent/tree/testnet-2)
+| [concent-deployment](https://github.com/golemfactory/concent-deployment)                           | [0.10.5](https://github.com/golemfactory/concent-deployment/tree/v0.10.5)        | [testnet branch](https://github.com/golemfactory/concent-deployment/tree/testnet-2)
+| [concent-deployment-values](https://github.com/golemfactory/concent-deployment-values)             | [dff4bf87](https://github.com/golemfactory/concent-deployment-values/commit/dff4bf87055b304ca2ea9d7c47726c7f70353f3a) | [testnet branch](https://github.com/golemfactory/concent-deployment-values/tree/testnet-2)
+| [golem-messages](https://github.com/golemfactory/golem-messages)                                   | [2.15.2](https://github.com/golemfactory/golem-messages/tree/v2.15.2)                                                   | [Concent requirements on testnet branch](https://github.com/golemfactory/concent/blob/testnet-2/concent_api/requirements.txt)
+| [golem-smart-contracts-interface](https://github.com/golemfactory/golem-smart-contracts-interface) | [1.6.1](https://github.com/golemfactory/golem-smart-contracts-interface/tree/v1.6.1)                                  | [Concent requirements on testnet branch](https://github.com/golemfactory/concent/blob/testnet-2/concent_api/requirements.txt)
 
 ### Keys and certificates
 #### Concent public key

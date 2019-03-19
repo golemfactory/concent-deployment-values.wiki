@@ -74,14 +74,26 @@ H9LepNSbGak=
 ## staging
 Address: `http://staging.concent.golem.network`
 
+### staging-1
 ### Versions
 | Component                                                                                          | Version                                                                                                               | Source
 |----------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------
-| [concent](https://github.com/golemfactory/concent)                                                 | [a55e774c](https://github.com/golemfactory/concent/commit/a55e774cd46d4c1cc5a26375b3eb37c6bfd57e84)                   | [staging branch](https://github.com/golemfactory/concent/tree/staging)
-| [concent-deployment](https://github.com/golemfactory/concent-deployment)                           | [95bd298a](https://github.com/golemfactory/concent-deployment/commit/95bd298a383ea1cde8bc15fdc3472b84fe5c508d)        | [staging branch](https://github.com/golemfactory/concent-deployment/tree/staging)
-| [concent-deployment-values](https://github.com/golemfactory/concent-deployment-values)             | [1b0bd47c](https://github.com/golemfactory/concent-deployment-values/commit/1b0bd47c7b3a9cb0bb00b0b53d0172c0ba73ed70) | [staging branch](https://github.com/golemfactory/concent-deployment-values/tree/staging)
-| [golem-messages](https://github.com/golemfactory/golem-messages)                                   | [2.24.2](https://github.com/golemfactory/golem-messages/tree/v2.24.2)                                                   | [Concent requirements on staging branch](https://github.com/golemfactory/concent/blob/staging/concent_api/requirements.txt) 
+| [concent](https://github.com/golemfactory/concent)                                                 | [565ee1b6](https://github.com/golemfactory/concent/commit/565ee1b63c4ccafaad53517bd886eacd94b33962)                   | [staging branch](https://github.com/golemfactory/concent/tree/staging)
+| [concent-deployment](https://github.com/golemfactory/concent-deployment)                           | [59072568](https://github.com/golemfactory/concent-deployment/commit/59072568aa730d6dd22983f8856e8153644bfcd3)        | [staging branch](https://github.com/golemfactory/concent-deployment/tree/staging)
+| [concent-deployment-values](https://github.com/golemfactory/concent-deployment-values)             | [cf21a0d1](https://github.com/golemfactory/concent-deployment-values/commit/cf21a0d13bd173b787fc06d000ddebe3d87c676d) | [staging branch](https://github.com/golemfactory/concent-deployment-values/tree/staging)
+| [golem-messages](https://github.com/golemfactory/golem-messages)                                   | [3.3.0](https://github.com/golemfactory/golem-messages/tree/v3.3.0)                                                   | [Concent requirements on staging branch](https://github.com/golemfactory/concent/blob/staging/concent_api/requirements.txt) 
 | [golem-smart-contracts-interface](https://github.com/golemfactory/golem-smart-contracts-interface) | [1.6.1](https://github.com/golemfactory/golem-smart-contracts-interface/tree/v1.6.1)                                  | [Concent requirements on staging branch](https://github.com/golemfactory/concent/blob/staging/concent_api/requirements.txt) 
+
+### staging-2
+### Versions
+| Component                                                                                          | Version                                                                                                               | Source
+|----------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------
+| [concent](https://github.com/golemfactory/concent)                                                 | [0.11.0](https://github.com/golemfactory/concent/tree/v0.11.0)                   | [staging branch](https://github.com/golemfactory/concent/tree/staging-2)
+| [concent-deployment](https://github.com/golemfactory/concent-deployment)                           | [0.11.1](https://github.com/golemfactory/concent-deployment/tree/v0.11.1)        | [staging branch](https://github.com/golemfactory/concent-deployment/tree/staging-2)
+| [concent-deployment-values](https://github.com/golemfactory/concent-deployment-values)             | [cf21a0d13](https://github.com/golemfactory/concent-deployment-values/commit/cf21a0d13bd173b787fc06d000ddebe3d87c676d) | [staging branch](https://github.com/golemfactory/concent-deployment-values/tree/staging-2)
+| [golem-messages](https://github.com/golemfactory/golem-messages)                                   | [2.24.3](https://github.com/golemfactory/golem-messages/tree/v2.24.3)                                                   | [Concent requirements on staging branch](https://github.com/golemfactory/concent/blob/staging-2/concent_api/requirements.txt)
+| [golem-smart-contracts-interface](https://github.com/golemfactory/golem-smart-contracts-interface) | [1.6.1](https://github.com/golemfactory/golem-smart-contracts-interface/tree/v1.6.1)                                  | [Concent requirements on staging branch](https://github.com/golemfactory/concent/blob/staging-2/concent_api/requirements.txt)
+
 ### Keys and certificates
 #### Concent public key
 ```python

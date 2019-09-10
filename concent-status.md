@@ -169,7 +169,7 @@ b'\xf3\x97\x19\xcdX\xda\x86tiP\x1c&\xd39M\x9e\xa4\xddb\x89\xb5,]O\xd5cR\x84\xb85
 
 #### Concent ethereum public key
 ```python
-cd53fdaa9e9f79b16b39b55d7936d2735071b6af8b7860f0bc40aa80cded80060f05cf189aec96f977a1dbc589b48b69bc529f8f5059274f0f541218c76ce136
+a2bd13da780aa3cc44838333e5008f34ff14c46e045e1fd8b6ab1f25c4981a467463a23402168f78c1094a098dbd7d10ab2ef241606916b1a1190a7a2252b09e
 ```
 
 #### GNT Deposit contract address

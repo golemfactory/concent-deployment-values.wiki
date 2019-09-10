@@ -174,7 +174,7 @@ cd53fdaa9e9f79b16b39b55d7936d2735071b6af8b7860f0bc40aa80cded80060f05cf189aec96f9
 
 #### GNT Deposit contract address
 ```python
-0xcfB81A6EE3ae6aD4Ac59ddD21fB4589055c13DaD
+0x10ef3a07ea272E024cC0a66eCAe1Ba81eb3f5794
 ```
 
 #### SSL certificate

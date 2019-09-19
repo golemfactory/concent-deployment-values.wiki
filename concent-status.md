@@ -151,6 +151,9 @@ Bca8VP+3+JXM5zxPzB+3bCEF0TZx2IvkpvvKng==
 ## dev
 Address: `http://devel.concent.golem.network`
 
+| Cluster status:     | Unavailable |
+| ---                 | ---         |
+
 ### Versions
 **NOTE:** This is a development cluster and versions change rapidly.
 

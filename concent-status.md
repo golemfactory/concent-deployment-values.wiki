@@ -78,11 +78,11 @@ Address: `http://staging.concent.golem.network`
 ### Versions
 | Component                                                                                          | Version                                                                                                               | Source
 |----------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------
-| [concent](https://github.com/golemfactory/concent)                                                 | [5e28184b](https://github.com/golemfactory/concent/commit/5e28184b3a6fcd7a995e5c68332d9fea8681ccad)                   | [staging branch](https://github.com/golemfactory/concent/tree/staging)
-| [concent-deployment](https://github.com/golemfactory/concent-deployment)                           | [77e6fa67](https://github.com/golemfactory/concent-deployment/commit/77e6fa67508f036935600eed01dbe6cbb7e7b5a6)        | [staging branch](https://github.com/golemfactory/concent-deployment/tree/staging)
-| [concent-deployment-values](https://github.com/golemfactory/concent-deployment-values)             | [92242675](https://github.com/golemfactory/concent-deployment-values/commit/922426751d285cf7e264509a7a23fdd59390e140) | [staging branch](https://github.com/golemfactory/concent-deployment-values/tree/staging)
-| [golem-messages](https://github.com/golemfactory/golem-messages)                                   | [3.11.0](https://github.com/golemfactory/golem-messages/tree/v3.11.0)                                                   | [Concent requirements on staging branch](https://github.com/golemfactory/concent/blob/staging/concent_api/requirements.txt) 
-| [golem-smart-contracts-interface](https://github.com/golemfactory/golem-smart-contracts-interface) | [1.10.0](https://github.com/golemfactory/golem-smart-contracts-interface/tree/v1.9.0)                                  | [Concent requirements on staging branch](https://github.com/golemfactory/concent/blob/staging/concent_api/requirements.txt) 
+| [concent](https://github.com/golemfactory/concent)                                                 | [6d8dfb43](https://github.com/golemfactory/concent/commit/6d8dfb432a2793f65c83383018f131118e47bb4b)                   | [staging branch](https://github.com/golemfactory/concent/tree/staging)
+| [concent-deployment](https://github.com/golemfactory/concent-deployment)                           | [db7bc21a](https://github.com/golemfactory/concent-deployment/commit/db7bc21ae97777dd28ccd8541fcdfc2ba0a5ae60)        | [staging branch](https://github.com/golemfactory/concent-deployment/tree/staging)
+| [concent-deployment-values](https://github.com/golemfactory/concent-deployment-values)             | [f53e3cb6](https://github.com/golemfactory/concent-deployment-values/commit/f53e3cb653652c09d4036b012e0241e4f76edcd4) | [staging branch](https://github.com/golemfactory/concent-deployment-values/tree/staging)
+| [golem-messages](https://github.com/golemfactory/golem-messages)                                   | [3.14.0](https://github.com/golemfactory/golem-messages/tree/v3.14.0)                                                   | [Concent requirements on staging branch](https://github.com/golemfactory/concent/blob/staging/concent_api/requirements.txt) 
+| [golem-smart-contracts-interface](https://github.com/golemfactory/golem-smart-contracts-interface) | [1.10.3](https://github.com/golemfactory/golem-smart-contracts-interface/tree/v1.10.3)                                  | [Concent requirements on staging branch](https://github.com/golemfactory/concent/blob/staging/concent_api/requirements.txt) 
 
 ### Keys
 #### Concent ethereum public key
@@ -98,11 +98,11 @@ e7f3ff4653b580efd24ab91957d87111ed0f7d6361a596b5cb323f9dbdd75fba940f898dfdb9d9f8
 ### Versions
 | Component                                                                                          | Version                                                                                                               | Source
 |----------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------
-| [concent](https://github.com/golemfactory/concent)                                                 | [a0ee3ce5](https://github.com/golemfactory/concent/commit/a0ee3ce59d7cbb48196876e3ea69ea4561e58d90)                   | [staging branch](https://github.com/golemfactory/concent/tree/staging-2)
-| [concent-deployment](https://github.com/golemfactory/concent-deployment)                           | [f73a0b44](https://github.com/golemfactory/concent-deployment/commit/f73a0b44b23ce88570a42029a90e1b3278a9a742)        | [staging branch](https://github.com/golemfactory/concent-deployment/tree/staging-2)
-| [concent-deployment-values](https://github.com/golemfactory/concent-deployment-values)             | [ac0b3e24](https://github.com/golemfactory/concent-deployment-values/commit/ac0b3e24a3573e810b7a2e4f93b81ed1ad945685) | [staging branch](https://github.com/golemfactory/concent-deployment-values/tree/staging-2)
-| [golem-messages](https://github.com/golemfactory/golem-messages)                                   | [3.7.0](https://github.com/golemfactory/golem-messages/tree/v3.7.0)                                                   | [Concent requirements on staging branch](https://github.com/golemfactory/concent/blob/staging-2/concent_api/requirements.txt)
-| [golem-smart-contracts-interface](https://github.com/golemfactory/golem-smart-contracts-interface) | [1.9.10](https://github.com/golemfactory/golem-smart-contracts-interface/tree/v1.9.0)                                  | [Concent requirements on staging branch](https://github.com/golemfactory/concent/blob/staging-2/concent_api/requirements.txt)
+| [concent](https://github.com/golemfactory/concent)                                                 | [5e28184b](https://github.com/golemfactory/concent/commit/5e28184b3a6fcd7a995e5c68332d9fea8681ccad)                   | [staging branch](https://github.com/golemfactory/concent/tree/staging-2)
+| [concent-deployment](https://github.com/golemfactory/concent-deployment)                           | [77e6fa67](https://github.com/golemfactory/concent-deployment/commit/77e6fa67508f036935600eed01dbe6cbb7e7b5a6)        | [staging branch](https://github.com/golemfactory/concent-deployment/tree/staging-2)
+| [concent-deployment-values](https://github.com/golemfactory/concent-deployment-values)             | [f53e3cb6](https://github.com/golemfactory/concent-deployment-values/commit/f53e3cb653652c09d4036b012e0241e4f76edcd4) | [staging branch](https://github.com/golemfactory/concent-deployment-values/tree/staging-2)
+| [golem-messages](https://github.com/golemfactory/golem-messages)                                   | [3.11.0](https://github.com/golemfactory/golem-messages/tree/v3.7.0)                                                   | [Concent requirements on staging branch](https://github.com/golemfactory/concent/blob/staging-2/concent_api/requirements.txt)
+| [golem-smart-contracts-interface](https://github.com/golemfactory/golem-smart-contracts-interface) | [1.10.0](https://github.com/golemfactory/golem-smart-contracts-interface/tree/v1.10.0)                                  | [Concent requirements on staging branch](https://github.com/golemfactory/concent/blob/staging-2/concent_api/requirements.txt)
 
 ### Keys and certificates
 #### Concent public key
@@ -112,12 +112,12 @@ b'b\x9b>\xf3\xb3\xefW\x92\x93\xfeIW\xd1\n\xf0j\x91\t\xdf\x95\x84\x81b6C\xe8\xe0\
 
 #### Concent ethereum public key
 ```python
-87de78f0ad80b0de614e9c5539a0a59daeb7ede3cd7529418204dea2441fa40f7d96ff73c87b3b381709ca52d39485f453da4f48834b94d9d59bfd0bccfbf896
+e7f3ff4653b580efd24ab91957d87111ed0f7d6361a596b5cb323f9dbdd75fba940f898dfdb9d9f812311459cfd9bbde9ff4cf57e7429fa32e065b87d34b5d14
 ```
 
 #### GNT Deposit contract address
 ```python
-0x6486b37b9BaF682B4Eb5Ad05A5757734eD67629f
+0x863f24E4E4217692Def7EFc0824A42c7D0585B26
 ```
 
 #### SSL certificate

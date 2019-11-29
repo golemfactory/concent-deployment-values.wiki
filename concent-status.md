@@ -10,21 +10,32 @@ Address: `https://test.concent.golem.network`
 ### Versions
 | Component                                                                                          | Version                                                                                                               | Source
 |----------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------
-| [concent](https://github.com/golemfactory/concent)                                                 | [0.12.0](https://github.com/golemfactory/concent/tree/v0.12.0)                   | [testnet branch](https://github.com/golemfactory/concent/tree/testnet)
-| [concent-deployment](https://github.com/golemfactory/concent-deployment)                           | [0.12.0](https://github.com/golemfactory/concent-deployment/tree/v0.12.0)        | [testnet branch](https://github.com/golemfactory/concent-deployment/tree/testnet)
-| [concent-deployment-values](https://github.com/golemfactory/concent-deployment-values)             | [7ad156c8](https://github.com/golemfactory/concent-deployment-values/commit/7ad156c81ca988566e79c924660c9951547890d6) | [testnet branch](https://github.com/golemfactory/concent-deployment-values/tree/testnet)
-| [golem-messages](https://github.com/golemfactory/golem-messages)                                   | [3.7.0](https://github.com/golemfactory/golem-messages/tree/v3.7.0)                                                   | [Concent requirements on testnet branch](https://github.com/golemfactory/concent/blob/testnet/concent_api/requirements.txt)
-| [golem-smart-contracts-interface](https://github.com/golemfactory/golem-smart-contracts-interface) | [1.9.0](https://github.com/golemfactory/golem-smart-contracts-interface/tree/v1.9.0)                                  | [Concent requirements on testnet branch](https://github.com/golemfactory/concent/blob/testnet/concent_api/requirements.txt)
+| [concent](https://github.com/golemfactory/concent)                                                 | [0.13.0](https://github.com/golemfactory/concent/tree/v0.13.0)                   | [testnet branch](https://github.com/golemfactory/concent/tree/testnet)
+| [concent-deployment](https://github.com/golemfactory/concent-deployment)                           | [0.13.0](https://github.com/golemfactory/concent-deployment/tree/v0.13.0)        | [testnet branch](https://github.com/golemfactory/concent-deployment/tree/testnet)
+| [concent-deployment-values](https://github.com/golemfactory/concent-deployment-values)             | [a4430986](https://github.com/golemfactory/concent-deployment-values/commit/a44309861318f936e1d5975a9cdf808f7ae4d8fa) | [testnet branch](https://github.com/golemfactory/concent-deployment-values/tree/testnet)
+| [golem-messages](https://github.com/golemfactory/golem-messages)                                   | [3.11.0](https://github.com/golemfactory/golem-messages/tree/v3.11.0)                                                   | [Concent requirements on testnet branch](https://github.com/golemfactory/concent/blob/testnet/concent_api/requirements.txt)
+| [golem-smart-contracts-interface](https://github.com/golemfactory/golem-smart-contracts-interface) | [1.10.3](https://github.com/golemfactory/golem-smart-contracts-interface/tree/v1.10.3)                                  | [Concent requirements on testnet branch](https://github.com/golemfactory/concent/blob/testnet/concent_api/requirements.txt)
+
+### Keys
+#### Concent ethereum public key
+```python
+10240f19fb07346d62a0a4a20c9870ef8cb62c956b2f0e5fb43b73a5595d711c1923f68625f38f4d58475d819467ae24c2ee51612c88939a2936c6c35e09fe85
+```
+
+#### GNT Deposit contract address
+```python
+0x74751ae0b80276dB6b9310b7F8F79fe044205b83
+```
 
 ### testnet-2
 ### Versions
 | Component                                                                                          | Version                                                                                                               | Source
 |----------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------
-| [concent](https://github.com/golemfactory/concent)                                                 | [0.11.1](https://github.com/golemfactory/concent/tree/v0.11.1)                   | [testnet branch](https://github.com/golemfactory/concent/tree/testnet-2)
-| [concent-deployment](https://github.com/golemfactory/concent-deployment)                           | [0.11.2](https://github.com/golemfactory/concent-deployment/tree/v0.11.2)        | [testnet branch](https://github.com/golemfactory/concent-deployment/tree/testnet-2)
-| [concent-deployment-values](https://github.com/golemfactory/concent-deployment-values)             | [3ad56095](https://github.com/golemfactory/concent-deployment-values/commit/3ad5609595210aa2309a6bf5ca56c0e55e8dfd9a) | [testnet branch](https://github.com/golemfactory/concent-deployment-values/tree/testnet-2)
-| [golem-messages](https://github.com/golemfactory/golem-messages)                                   | [2.24.3](https://github.com/golemfactory/golem-messages/tree/v2.24.3)                                                   | [Concent requirements on testnet branch](https://github.com/golemfactory/concent/blob/testnet-2/concent_api/requirements.txt)
-| [golem-smart-contracts-interface](https://github.com/golemfactory/golem-smart-contracts-interface) | [1.6.1](https://github.com/golemfactory/golem-smart-contracts-interface/tree/v1.6.1)                                  | [Concent requirements on testnet branch](https://github.com/golemfactory/concent/blob/testnet-2/concent_api/requirements.txt)
+| [concent](https://github.com/golemfactory/concent)                                                 | [0.12.1](https://github.com/golemfactory/concent/tree/v0.12.1)                   | [testnet branch](https://github.com/golemfactory/concent/tree/testnet-2)
+| [concent-deployment](https://github.com/golemfactory/concent-deployment)                           | [0.12.1](https://github.com/golemfactory/concent-deployment/tree/v0.12.1)        | [testnet branch](https://github.com/golemfactory/concent-deployment/tree/testnet-2)
+| [concent-deployment-values](https://github.com/golemfactory/concent-deployment-values)             | [25adf31d](https://github.com/golemfactory/concent-deployment-values/commit/25adf31d5867c5271c2fbf6893ed6b755a763331) | [testnet branch](https://github.com/golemfactory/concent-deployment-values/tree/testnet-2)
+| [golem-messages](https://github.com/golemfactory/golem-messages)                                   | [3.7.0](https://github.com/golemfactory/golem-messages/tree/v3.7.0)                                                   | [Concent requirements on testnet branch](https://github.com/golemfactory/concent/blob/testnet-2/concent_api/requirements.txt)
+| [golem-smart-contracts-interface](https://github.com/golemfactory/golem-smart-contracts-interface) | [1.10.2](https://github.com/golemfactory/golem-smart-contracts-interface/tree/v1.10.2)                                  | [Concent requirements on testnet branch](https://github.com/golemfactory/concent/blob/testnet-2/concent_api/requirements.txt)
 
 ### Keys and certificates
 #### Concent public key
@@ -34,12 +45,12 @@ b"\xf0\x08\xd9\x80V\t\xf3'B\x83\x8dT\xec\xa7s\x1d\xfdC\x92\xa8}GM\x94\x03F\xeaF\
 
 #### Concent ethereum public key
 ```python
-a7ea7479471be3035e3de19ecc495c13ab77d0f9c0bfcfb2b60356d89d874c6a0e016b1610719cd16581025bb65431f2c45f2ce4be2609ee88a63c9ef05e9e8c
+d70bf028d368b37dafe65a46ccce7fa073040a0b26291c87106d2936d89a19637c42baf549a6961390398aa0a1530b16c59665009ba49f7e33f24e9f8584cd6b
 ```
 
 #### GNT Deposit contract address
 ```python
-0x694667D7787CFca1892606E81734860a617537B2
+0x6f79f341974C9B1292191D2c2C288277C87A9dfC
 ```
 
 #### SSL certificate

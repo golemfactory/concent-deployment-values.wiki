@@ -1,8 +1,31 @@
 # Status of Concent clusters
 
 ## mainnet
-**Not created yet**.
+Address: `https://main.concent.golem.network`
+### Versions
+| Component                                                                                          | Version                                                                                                               | Source
+|----------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------
+| [concent](https://github.com/golemfactory/concent)                                                 | [0.14.0](https://github.com/golemfactory/concent/tree/v0.14.0)                   | [mainnet branch](https://github.com/golemfactory/concent/tree/mainnet)
+| [concent-deployment](https://github.com/golemfactory/concent-deployment)                           | [0.14.0](https://github.com/golemfactory/concent-deployment/tree/v0.14.0)        | [mainnet branch](https://github.com/golemfactory/concent-deployment/tree/mainnet)
+| [concent-deployment-values](https://github.com/golemfactory/concent-deployment-values)             | [69db5a99](https://github.com/golemfactory/concent-deployment-values/commit/69db5a997d84cab26821d6975718a02140c38289) | [mainnet branch](https://github.com/golemfactory/concent-deployment-values/tree/mainnet)
+| [golem-messages](https://github.com/golemfactory/golem-messages)                                   | [3.14.0](https://github.com/golemfactory/golem-messages/tree/v3.14.0)                                                   | [Concent requirements on mainnet branch](https://github.com/golemfactory/concent/blob/mainnet/concent_api/requirements.txt)
+| [golem-smart-contracts-interface](https://github.com/golemfactory/golem-smart-contracts-interface) | [1.10.3](https://github.com/golemfactory/golem-smart-contracts-interface/tree/v1.10.3)                                  | [Concent requirements on mainnet branch](https://github.com/golemfactory/concent/blob/mainnet/concent_api/requirements.txt)
 
+### Keys
+#### Concent public key
+```python
+b'F[\x03\xa8\xab[\x98\xd4\xd4$\xf8\xe1\x0fG\x92\xa1\xb2\xef*\xc5`}\xb52\xaaU\x1f\xd4\x8b\t\xb5=r\\\x8c\x07A`\x8c\x1a\x83\x01>@\x9b\x87\x17\x8d/\xfc\x0b\xa5\xe1\x80.\x9dm\xbcQ\x93hR\x1f6'
+```
+
+#### Concent ethereum public key
+```python
+0bb2034f59cb30aa85ac0020238a8b98d6d37965713756cfa2a825da05ec486edf65c02f97fd13f49a81fd4ff68119aad9b7395d16ad2afa9a88626c56cc729c
+```
+
+#### GNT Deposit contract address
+```python
+0x98d3ca6528A2532Ffd9BDef50F92189568932570
+```
 ## testnet
 Address: `https://test.concent.golem.network`
 
